@@ -296,6 +296,11 @@ def _tick(obj: Any, *_: Any) -> None:
         parar()
 
 
+def _reanudar() -> None:
+    if _estado["en_menu"] and op_activo.value and _callar_bl2():
+        tocar()
+
+
 def _al_cambiar(_op: Any, valor: bool) -> None:
     if not mod.is_enabled or not _estado["en_menu"]:
         return
