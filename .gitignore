@@ -1,2 +1,4 @@
 release/
 __pycache__/
+portada/*
+!portada/armar.py
